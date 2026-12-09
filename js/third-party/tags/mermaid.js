@@ -20,7 +20,7 @@ document.addEventListener('page:loaded', () => {
         }
       });
       mermaid.initialize({
-        theme    : CONFIG.darkmode && window.matchMedia('(prefers-color-scheme: dark)').matches ? CONFIG.mermaid.theme.dark : CONFIG.mermaid.theme.light,
+        theme    : CONFIG.darkmode && document.documentElement.dataset.theme === 'dark' ? CONFIG.mermaid.theme.dark : CONFIG.mermaid.theme.light,
         logLevel : 4,
         flowchart: { curve: 'linear' },
         gantt    : { axisFormat: '%m/%d/%Y' },
