@@ -15,18 +15,22 @@
   followBrowserTheme();
 
   document.addEventListener('DOMContentLoaded', function() {
-    const button = document.querySelector('.theme-switcher');
+    const buttons = document.querySelectorAll('.theme-switcher');
 
     function updateLabel() {
-      const label = root.dataset.theme === 'dark' ? button.dataset.labelLight : button.dataset.labelDark;
-      button.setAttribute('aria-label', label);
-      button.title = label;
+      buttons.forEach(function(button) {
+        const label = root.dataset.theme === 'dark' ? button.dataset.labelLight : button.dataset.labelDark;
+        button.setAttribute('aria-label', label);
+        button.title = label;
+      });
     }
 
     updateLabel();
-    button.addEventListener('click', function() {
-      setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
-      updateLabel();
+    buttons.forEach(function(button) {
+      button.addEventListener('click', function() {
+        setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+        updateLabel();
+      });
     });
 
     prefersLight.addEventListener('change', function() {

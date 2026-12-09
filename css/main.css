@@ -1010,6 +1010,29 @@ pre code {
   outline: 2px solid currentColor;
   outline-offset: 2px;
 }
+.site-theme-control {
+  margin-inline-start: 24px;
+  margin-inline-end: 10px;
+}
+@media (max-width: 767px) {
+  .site-theme-control {
+    display: none;
+  }
+}
+.site-theme-control-mobile {
+  display: none;
+}
+@media (max-width: 767px) {
+  .site-theme-control-mobile {
+    display: flex;
+    margin-inline-start: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .site-nav-toggle {
+    margin-inline-end: 46px;
+  }
+}
 .theme-switcher .theme-sun,
 :root[data-theme='dark'] .theme-switcher .theme-moon {
   display: none;
@@ -2692,7 +2715,7 @@ hr {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #fff;
+  background: #fc82aa;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
