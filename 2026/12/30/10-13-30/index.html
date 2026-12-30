@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 6.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog/css/main.css?v=theme-switcher-3">
+  <link id="dark-highlight" rel="stylesheet" href="/blog/css/dark-highlight.css" media="not all">
+  <script src="/blog/js/theme-switcher.js?v=2"></script>
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha256-/4UQcSmErDzPCMAiuOiWPVVsNN2s3ZY/NsmXNcj0IFc=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"zzhenyao.github.io","root":"/blog/","images":"/blog/images","scheme":"Mist","darkmode":true,"version":"8.15.0","exturl":false,"sidebar":{"position":"right","display":"hide","padding":18,"offset":12},"copycode":{"enable":false,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/blog/search.xml","localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/blog/js/config.js"></script>
+
+    <meta name="description" content="按论文年份整理 2026 年的阅读笔记，涵盖图像质量评价、图像生成与超分辨率、视频编辑与检索、多模态推理和推理加速。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026 年论文阅读笔记汇总">
+<meta property="og:url" content="https://zzhenyao.github.io/blog/2026/12/30/10-13-30/index.html">
+<meta property="og:site_name" content="且听风吟">
+<meta property="og:description" content="按论文年份整理 2026 年的阅读笔记，涵盖图像质量评价、图像生成与超分辨率、视频编辑与检索、多模态推理和推理加速。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-30T02:13:30.000Z">
+<meta property="article:modified_time" content="2026-12-30T09:10:43.146Z">
+<meta property="article:author" content="yao">
+<meta property="article:tag" content="深度学习, 论文阅读">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://zzhenyao.github.io/blog/2026/12/30/10-13-30/">
+
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://zzhenyao.github.io/blog/2026/12/30/10-13-30/","path":"2026/12/30/10-13-30/","title":"2026 年论文阅读笔记汇总"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2026 年论文阅读笔记汇总 | 且听风吟</title>
+  
+
+
+
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/blog/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">且听风吟</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">轻舟过万重,青山依旧在</p>
+  </div>
+
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+    <div class="site-theme-control-mobile">
+      <button type="button" class="theme-switcher" aria-label="切换到浅色主题"
+        data-label-dark="切换到深色主题" data-label-light="切换到浅色主题">
+  <svg class="theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z"/>
+  </svg>
+  <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.5"/>
+    <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+</button>
+
+    </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/blog/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/blog/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/blog/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+  <div class="site-theme-control">
+    <button type="button" class="theme-switcher" aria-label="切换到浅色主题"
+        data-label-dark="切换到深色主题" data-label-light="切换到浅色主题">
+  <svg class="theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z"/>
+  </svg>
+  <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.5"/>
+    <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+</button>
+
+  </div>
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup"><div class="search-header">
+  <span class="search-icon">
+    <i class="fa fa-search"></i>
+  </span>
+  <div class="search-input-container">
+    <input autocomplete="off" autocapitalize="off" maxlength="80"
+           placeholder="搜索..." spellcheck="false"
+           type="search" class="search-input">
+  </div>
+  <span class="popup-btn-close" role="button">
+    <i class="fa fa-times-circle"></i>
+  </span>
+</div>
+<div class="search-result-container no-result">
+  <div class="search-result-icon">
+    <i class="fa fa-spinner fa-pulse fa-5x"></i>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">系列文章</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#2023-%E5%B9%B4"><span class="nav-number">1.1.</span> <span class="nav-text">2023 年</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BB%B7"><span class="nav-number">1.1.1.</span> <span class="nav-text">图像质量评价</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2024-%E5%B9%B4"><span class="nav-number">1.2.</span> <span class="nav-text">2024 年</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BB%B7-2"><span class="nav-number">1.2.1.</span> <span class="nav-text">图像质量评价</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%AB%98%E5%88%86%E8%BE%A8%E7%8E%87%E5%9B%BE%E5%83%8F%E7%94%9F%E6%88%90%E4%B8%8E%E8%B6%85%E5%88%86%E8%BE%A8%E7%8E%87"><span class="nav-number">1.2.2.</span> <span class="nav-text">高分辨率图像生成与超分辨率</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%A7%86%E9%A2%91%E9%A3%8E%E6%A0%BC%E8%BF%81%E7%A7%BB%E4%B8%8E%E8%99%9A%E6%8B%9F%E8%AF%95%E8%A1%A3"><span class="nav-number">1.2.3.</span> <span class="nav-text">视频风格迁移与虚拟试衣</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2025-%E5%B9%B4"><span class="nav-number">1.3.</span> <span class="nav-text">2025 年</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BB%B7-3"><span class="nav-number">1.3.1.</span> <span class="nav-text">图像质量评价</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A4%9A%E5%9B%BE%E7%90%86%E8%A7%A3"><span class="nav-number">1.3.2.</span> <span class="nav-text">多图理解</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A4%9A%E6%A8%A1%E6%80%81%E6%8E%A8%E7%90%86%E5%8A%A0%E9%80%9F"><span class="nav-number">1.3.3.</span> <span class="nav-text">多模态推理加速</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2026-%E5%B9%B4"><span class="nav-number">1.4.</span> <span class="nav-text">2026 年</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%A7%86%E9%A2%91%E6%A3%80%E7%B4%A2"><span class="nav-number">1.4.1.</span> <span class="nav-text">视频检索</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BB%B7%E4%B8%8E%E4%BF%AE%E5%A4%8D"><span class="nav-number">1.4.2.</span> <span class="nav-text">图像质量评价与修复</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A4%9A%E8%A7%86%E5%9B%BE%E7%A9%BA%E9%97%B4%E6%8E%A8%E7%90%86"><span class="nav-number">1.4.3.</span> <span class="nav-text">多视图空间推理</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A4%9A%E6%A8%A1%E6%80%81%E6%8E%A8%E7%90%86%E5%8A%A0%E9%80%9F-2"><span class="nav-number">1.4.4.</span> <span class="nav-text">多模态推理加速</span></a></li></ol></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="yao"
+      src="/blog/images/logo.png">
+  <p class="site-author-name" itemprop="name">yao</p>
+  <div class="site-description" itemprop="description"></div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog/archives/">
+          <span class="site-state-item-count">108</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/blog/categories/">
+        <span class="site-state-item-count">17</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/blog/tags/">
+        <span class="site-state-item-count">48</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/zzhenyao" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;zzhenyao" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://zzhenyao.github.io/blog/2026/12/30/10-13-30/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog/images/logo.png">
+      <meta itemprop="name" content="yao">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="且听风吟">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2026 年论文阅读笔记汇总 | 且听风吟">
+      <meta itemprop="description" content="按论文年份整理 2026 年的阅读笔记，涵盖图像质量评价、图像生成与超分辨率、视频编辑与检索、多模态推理和推理加速。">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2026 年论文阅读笔记汇总
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-30 10:13:30 / 修改时间：17:10:43" itemprop="dateCreated datePublished" datetime="2026-12-30T10:13:30+08:00">2026-12-30</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/blog/categories/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/" itemprop="url" rel="index"><span itemprop="name">论文阅读</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+</div>
+
+
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+            <div class="post-description">按论文年份整理 2026 年的阅读笔记，涵盖图像质量评价、图像生成与超分辨率、视频编辑与检索、多模态推理和推理加速。</div>
+	<hr>
+        <h1>系列文章</h1>
+<p>这里的 2026 年是读论文的年份。下面按论文年份从早到晚排，有 arXiv 编号的按首版年份，其余按会议年份。</p>
+<p>顺着研究问题看，可以沿两条线读。</p>
+<ul>
+<li><strong>质量评价与多图推理</strong>。2023 年先看没有原图时怎么打分，2024 年看不同图片之间怎么比较。到 2025 年，问题细化到哪里失真、样本少怎么办，以及多张图里的证据来自哪一张。2026 年再看模型怎么主动裁图找证据、换视角回答空间问题。</li>
+<li><strong>图像生成、视频编辑与推理加速</strong>。2024 年看生成大图怎么分块、超分怎么选网络宽度、局部编辑怎么保留原有内容。2025 年看回答问题时哪些视觉信息可以提前读完，2026 年再看同一个模型读图和画图时怎么分配计算量。</li>
+</ul>
+<h2 id="2023-年">2023 年</h2>
+<h3 id="图像质量评价">图像质量评价</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-23-18/" title="RKIQT:Less is More: Learning Reference Knowledge Using No-Reference Image Quality Assessment">RKIQT - 用随机参考图教会模型做无参考质量评价</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-26-17/" title="QFM-IQM:Adaptive Feature Selection for No-Reference Image Quality Assessment by Mitigating Semantic Noise Sensitivity">QFM-IQM - 减少图像语义对质量打分的干扰</a>
+</li>
+</ul>
+<h2 id="2024-年">2024 年</h2>
+<h3 id="图像质量评价-2">图像质量评价</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-25-20/" title="CSIQA:Integrating Global Context Contrast and Local Sensitivity for Blind Image Quality Assessment">CSIQA - 跨图质量对比与局部失真感知</a>
+</li>
+</ul>
+<h3 id="高分辨率图像生成与超分辨率">高分辨率图像生成与超分辨率</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-31-59/" title="CutDiffusion:A Simple, Fast, Cheap, and Strong Diffusion Extrapolation Method">CutDiffusion - 先确定全图结构，再用重叠窗口补细节</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-33-54/" title="AnySR:Realizing Image Super-Resolution as Any-Scale, Any-Resource">AnySR - 按超分倍率调整网络宽度</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-32-58/" title="AccDiffusion v2:Towards More Accurate Higher-Resolution Diffusion Extrapolation">AccDiffusion v2 - 用局部提示词和边缘约束减少物体重复</a>
+</li>
+</ul>
+<h3 id="视频风格迁移与虚拟试衣">视频风格迁移与虚拟试衣</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-36-06/" title="UniVST:A Unified Framework for Training-free Localized Video Style Transfer">UniVST - 视频局部风格迁移中的主体保护与帧间一致性</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-34-59/" title="DiffusionTrend:A Minimalist Approach to Virtual Fashion Try-On">DiffusionTrend - 虚拟试衣中的服装注入与背景恢复</a>
+</li>
+</ul>
+<h2 id="2025-年">2025 年</h2>
+<h3 id="图像质量评价-3">图像质量评价</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-27-15/" title="PFD-IQA:Feature Denoising Diffusion Model for Blind Image Quality Assessment">PFD-IQA - 用扩散去噪恢复图像质量特征</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-24-19/" title="SHDIQA:Distilling Spatially-Heterogeneous Distortion Perception for Blind Image Quality Assessment">SHDIQA - 一张图里不同区域的失真怎么分别建模</a>
+</li>
+<li>
+<a href="/blog/2026/12/29/18-28-13/" title="GRMP-IQA:Few-Shot Image Quality Assessment via Adaptation of Vision-Language Models">GRMP-IQA - 少样本质量评价中的提示学习与梯度调整</a>
+</li>
+</ul>
+<h3 id="多图理解">多图理解</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-29-08/" title="CcDPO:Zooming from Context to Cue: Hierarchical Preference Optimization for Multi-Image MLLMs">CcDPO - 从多图上下文到局部线索的分层偏好优化</a>
+</li>
+</ul>
+<h3 id="多模态推理加速">多模态推理加速</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-37-07/" title="ParVTS:Parallel Vision Token Scheduling for Fast and Accurate Multimodal LMMs Inference">ParVTS - 并行处理主体和背景，保留与问题相关的信息</a>
+</li>
+</ul>
+<h2 id="2026-年">2026 年</h2>
+<h3 id="视频检索">视频检索</h3>
+<ul>
+<li>
+<a href="/blog/2026/04/18/09-36-25/" title="DreamPRVR:Imagine Before Concentration: Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval">DreamPRVR - 用全局语义辅助长视频中的局部片段匹配</a>
+</li>
+</ul>
+<h3 id="图像质量评价与修复">图像质量评价与修复</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-30-04/" title="Q-DeepSight:Incentivizing Thinking with Images for Image Quality Assessment and Refinement">Q-DeepSight - 裁剪局部取证，从质量打分到图像修复</a>
+</li>
+</ul>
+<h3 id="多视图空间推理">多视图空间推理</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-31-06/" title="OmniView-Space:Reinforcing Spatial Reasoning via Multi-Perspective Spatial Mapping">OmniView-Space - 多视图地图里的坐标系与视角转换</a>
+</li>
+</ul>
+<h3 id="多模态推理加速-2">多模态推理加速</h3>
+<ul>
+<li>
+<a href="/blog/2026/12/29/18-38-24/" title="CE-Router:Accelerating Unified Multimodal Models with Core-Expansion Routing and Unified Computation Scheduling">CE-Router - 图像理解与生成中的视觉 token 路由和计算调度</a>
+</li>
+</ul>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>yao
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://zzhenyao.github.io/blog/2026/12/30/10-13-30/" title="2026 年论文阅读笔记汇总">https://zzhenyao.github.io/blog/2026/12/30/10-13-30/</a>
+  </li>
+  <li class="post-copyright-license">
+    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
+          <div class="post-tags">
+              <a href="/blog/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/" rel="tag"># 深度学习, 论文阅读</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/blog/2026/12/29/18-38-24/" rel="prev" title="CE-Router:Accelerating Unified Multimodal Models with Core-Expansion Routing and Unified Computation Scheduling">
+                  <i class="fa fa-chevron-left"></i> CE-Router:Accelerating Unified Multimodal Models with Core-Expansion Routing and Unified Computation Scheduling
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    <div class="comments gitalk-container"></div>
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+
+<div class="copyright">
+  &copy; 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">yao</span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/mist/" rel="noopener" target="_blank">NexT.Mist</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
+<script src="/blog/js/comments.js"></script><script src="/blog/js/utils.js"></script><script src="/blog/js/motion.js"></script><script src="/blog/js/schemes/muse.js"></script><script src="/blog/js/next-boot.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.4.1/search.js" integrity="sha256-1kfA5uHPf65M5cphT2dvymhkuyHPQp5A53EGZOnOLmc=" crossorigin="anonymous"></script>
+<script src="/blog/js/third-party/search/local-search.js"></script>
+
+
+  <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/9.4.0/mermaid.min.js","integrity":"sha256-3JloMMI/ZQx6ryuhhZTsQJQmGAkXeni6PkshX7UUO2s="}}</script>
+  <script src="/blog/js/third-party/tags/mermaid.js"></script>
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/gitalk/1.8.0/gitalk.css" integrity="sha256-AJnUHL7dBv6PGaeyPQJcgQPDjt/Hn/PvYZde1iqfp8U=" crossorigin="anonymous">
+
+<script class="next-config" data-name="gitalk" type="application/json">{"enable":true,"github_id":"PKunicor","repo":"PKunicor.github.io","client_id":"2efe0e153686e5d9e67d","client_secret":"c84e031b6ac86ce366a6b61640a4b1a8e01d05e0","admin_user":"PKunicor","distraction_free_mode":true,"proxy":"https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token","language":"zh-CN","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/gitalk/1.8.0/gitalk.min.js","integrity":"sha256-MVK9MGD/XJaGyIghSVrONSnoXoGh3IFxLw0zfvzpxR4="},"path_md5":"64829b027c8aca3fdbca94f2e36c56f9"}</script>
+<script src="/blog/js/third-party/comments/gitalk.js"></script>
+
+</body>
+</html>
